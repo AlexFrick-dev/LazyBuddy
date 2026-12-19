@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="218" height="108" viewBox="-4 -4 218 108" role="img" content="&lt;mxfile&gt;&lt;diagram id=&quot;person&quot; name=&quot;person&quot;&gt;&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot; /&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;&lt;mxCell id=&quot;shape&quot; value=&quot;&amp;lt;b&amp;gt;%caption%&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style=&amp;quot;font-size:14px&amp;quot;&amp;gt;Человек&amp;lt;/span&amp;gt;&quot; style=&quot;rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#123452;fontColor=#FFFFFF;strokeColor=none;fontSize=19;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;&lt;mxGeometry x=&quot;0&quot; y=&quot;0&quot; width=&quot;210&quot; height=&quot;100&quot; as=&quot;geometry&quot; /&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;"><title>person</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#405871"/></marker></defs><g font-family="Arial, sans-serif"><rect x="0" y="0" width="210" height="100" rx="12" fill="#123452"/><text x="105" y="46" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">%caption%</text><text x="105" y="71" fill="#FFFFFF" font-size="14" font-weight="400" text-anchor="middle">Человек</text></g></svg>
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent; color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="200px" height="171px" viewBox="0 0 200 171" content="&lt;mxfile&gt;&lt;diagram id=&quot;person&quot; name=&quot;person&quot;&gt;nZTPk5sgFMf/Go+ZUdFde4xJNttDptPx0F5ZfSqzCBaxmv3riwgR1+x02xwIfN4PHo8veujQjGeB2/rCC6Be6Bejh45eGAZxgtTfRK4zeUyiGVSCFMZpARl5AwN9Q3tSQLdylJxTSdo1zDljkMsVw0LwYe1WcrretcUVbECWY7qlP0gh65kmsb/wZyBVbXcOfGNpsHU2oKtxwQcHoZOHDoJzOc+a8QB0ap7tyxz39IH1VpgAJj8ToPZvYRtk8nTyao8seM8KmKICD6VY5OZWAlVyOtREQtbifCKDunPFatlQ410SSg+ccqFToSBEUTyFlZxJhz/pn+KdFPwVrIVxBsbZ7vlFrecKf2Pamwq98IGq8tMXNamk9ohz3ErCmZpZq2qF42AixHvStZitzv/wq5+uRFex63QZ+yBqx8VyS3H0vf3jNKaxHjVJT3oMHb53Spr3szXog4GQMDq3Ye7vDLwBKa7KpXYlZgU1LHoMrepMmjAy6+s7OzbPobrlXhSjJkY09wW0O2YXKLvvl5fs59v+3LOIf9vdkeFWUSqPeq/wd/lojX5lnXrzVn5dOz/rkoyTJj9U2FpJrsbuyOc/2p5su56sm478ddOD+N+brpbLF0HbnO8qOv0B&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="shape">
+                    <g>
+                        <rect x="0" y="50" width="200" height="120" rx="14.4" ry="14.4" fill="#123452" stroke="none" pointer-events="all" style="fill: light-dark(rgb(18, 52, 82), rgb(171, 201, 226));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 198px; height: 1px; padding-top: 110px; margin-left: 1px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #FFFFFF; ">
+                                            <div style="display: inline-block; font-size: 19px; font-family: Helvetica; color: light-dark(#FFFFFF, #121212); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    %caption%
+                                                </b>
+                                                <br/>
+                                                <span style="font-size:14px">
+                                                    Человек
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="100" y="104" fill="#FFFFFF" font-family="Helvetica" font-size="19px" text-anchor="middle" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));">
+                                    <tspan x="100" y="104">
+                                        %caption%
+                                    </tspan>
+                                    <tspan x="100" y="127">
+                                        Человек
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="-DSMefsQMbSXzAGun4oO-1">
+                    <g transform="translate(0.5,0.5)">
+                        <ellipse cx="100" cy="40" rx="40" ry="40" fill="#123452" stroke="#ffffff" pointer-events="all" style="fill: light-dark(rgb(18, 52, 82), rgb(171, 201, 226)); stroke: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

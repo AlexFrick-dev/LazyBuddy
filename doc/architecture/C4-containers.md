@@ -4,6 +4,8 @@
 и завершает работу. Планировщик запускает его по расписанию. Владелец управляет
 работой через GitHub.
 
+[Компоненты контейнера LazyBuddy](C4-components.md)
+
 <!-- archtale:diagram -->
 ![](diagrams/C4-containers.drawio.svg)
 
