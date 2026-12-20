@@ -38,3 +38,5 @@ LazyBuddy — второй игрок в проекте. Он ищет небо�
 ## Архитектура
 
 [Контейнеры LazyBuddy и внешние системы](doc/architecture/C4-containers.md)
+
+[Жизненный цикл issue](doc/architecture/issue.md)
