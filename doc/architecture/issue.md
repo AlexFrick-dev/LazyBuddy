@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | Open | Backlog | Новая задача, предложенная LazyBuddy |
 | Open | Todo | План одобрен, можно начинать реализацию |
-| Open | In progress | |
+| Open | In progress | LazyBuddy взял задачу в работу |
 | Open | In review | |
 | Closed | Done | |
 | Closed | Not planned | |
@@ -62,3 +62,27 @@ LazyBuddy обновляет описание той же issue и только 
 todo "Todo" [status]
 backlog -> todo: План одобрен
 ```
+
+## Начало реализации
+
+Выбрав задачу в `Todo`, LazyBuddy проверяет, есть ли связанный PR.
+Если PR уже есть, приложение не начинает повторную реализацию.
+Иначе LazyBuddy без дополнительных комментариев и подтверждений
+переводит задачу в `In progress` и готовит рабочую ветку.
+
+```model issue-lifecycle
+in-progress "In progress" [status]
+todo -> in-progress: В работу
+```
+
+Для ветки и файла плана LazyBuddy использует номер issue и одно короткое
+название на английском в формате `kebab-case`. Например, для задачи №42
+о рефакторинге класса LazyBuddy выполняет три шага.
+
+1. Создаёт ветку `lazybuddy/42-refactor-class`.
+2. В этой ветке записывает одобренный план и критерии приёмки из описания
+   issue в новый файл `doc/plans/42-refactor-class.md`.
+3. Передаёт Sol исходный код и сохранённый план для реализации.
+
+С Git и GitHub работает только LazyBuddy. Sol получает задание без истории
+обсуждения и без доступа к `git` и `gh`.
